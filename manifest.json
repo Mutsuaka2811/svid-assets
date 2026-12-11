@@ -23,7 +23,8 @@
       "no_adjust": false,
       "snout_top": false,
       "colorable": true,
-      "body_ref": 111
+      "body_ref": 111,
+      "no_accessories": true
     }
   ],
   "accessories": [],
