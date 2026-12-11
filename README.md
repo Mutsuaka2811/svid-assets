@@ -35,12 +35,12 @@ Required files: `myskin/body.png`, `myskin/snout.png`,
 `myskin/face/open.png`, `myskin/face/half.png`, `myskin/face/closed.png`
 (the pixel skins use 48x48 sprites). Add them all to `files`.
 
-Colorable skin without a separate snout (like «Щекастый свин», id 8, folder
-`chubbycheeks`): grayscale `body.png` is tinted by the pig's chosen color.
+Colorable skin (like «Щекастый свин», id 8, folder `chubbycheeks`): grayscale
+`body.png` is tinted by the pig's chosen color.
 
 ```json
 {"id": 8, "name": "Щекастый свин", "kind": "folder", "folder": "chubbycheeks",
- "pixel_only": true, "colorable": true, "no_snout": true, "body_ref": 111}
+ "pixel_only": true, "colorable": true, "body_ref": 111}
 ```
 
 - `colorable: true` — body (and snout, if present) is tinted like the pix pig; face/accessories stay uncolored.
