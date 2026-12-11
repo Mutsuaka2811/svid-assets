@@ -48,7 +48,11 @@ Colorable skin without a separate snout (like «Щекастый свин», id 
 - `body_ref` — the gray value of the dominant body color (0–255 or 0..1).
 
 Note: plugin 3.17.2 ignores these three keys — the skin still appears (a missing `snout.png`
-is simply skipped), but in plain grayscale. True tinting needs the matching plugin patch.
+is simply skipped), but in plain grayscale. Plugin 3.17.3 honors them: the body is tinted
+by the pig's chosen color and the palette/HEX rows only show for colorable skins.
+
+The manifest also carries `sizes` (file size per path): clients compare their cached files
+against it and re-download only the broken ones — no revision bump needed for that.
 
 ## Adding a new accessory
 
