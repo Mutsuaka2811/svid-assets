@@ -21,7 +21,9 @@
       "folder": "ochkisvid",
       "pixel_only": true,
       "no_adjust": false,
-      "snout_top": false
+      "snout_top": false,
+      "colorable": true,
+      "body_ref": 111
     }
   ],
   "accessories": [],
