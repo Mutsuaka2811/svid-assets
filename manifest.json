@@ -1,8 +1,10 @@
 {
   "version": 1,
-  "revision": "3.15.0-initial",
+  "revision": "3.17.2-chubbycheeks",
   "description": "Screen Pig Pet assets. Built-in files are mirrored here; new ones can be added without updating the plugin.",
-  "skins": [],
+  "skins": [
+    {"id": 8, "name": "Щекастый свин", "kind": "folder", "folder": "chubbycheeks", "pixel_only": true, "no_adjust": false, "snout_top": false, "colorable": true, "no_snout": true, "body_ref": 111}
+  ],
   "accessories": [],
   "sounds": {},
   "files": [
@@ -51,6 +53,10 @@
     "brown/body.png",
     "brown/face.png",
     "brown/snout.png",
+    "chubbycheeks/body.png",
+    "chubbycheeks/face/closed.png",
+    "chubbycheeks/face/half.png",
+    "chubbycheeks/face/open.png",
     "eater/body.png",
     "eater/snout.png",
     "eater/face/closed.png",

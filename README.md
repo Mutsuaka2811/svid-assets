@@ -10,7 +10,7 @@ Only assets live here — no plugin source code.
 
 - `manifest.json` — catalog and file list (required)
 - `acc/*.png`, `accdark/*.png` — accessory sprites (dark variant for the «Опухоль» skin)
-- `pix/`, `std/`, `brown/`, `apple/`, `slime/`, `eater/`, `king/`, `suitcase/`, `melon/`, `infect/` — skin frames
+- `pix/`, `std/`, `brown/`, `apple/`, `slime/`, `eater/`, `king/`, `suitcase/`, `melon/`, `chubbycheeks/`, `infect/` — skin frames
 - `sounds/` — `.ogg` / `.mp3`
 
 ## Adding files without a plugin update
@@ -34,6 +34,21 @@ Append to `skins` (id must be the next free number):
 Required files: `myskin/body.png`, `myskin/snout.png`,
 `myskin/face/open.png`, `myskin/face/half.png`, `myskin/face/closed.png`
 (the pixel skins use 48x48 sprites). Add them all to `files`.
+
+Colorable skin without a separate snout (like «Щекастый свин», id 8, folder
+`chubbycheeks`): grayscale `body.png` is tinted by the pig's chosen color.
+
+```json
+{"id": 8, "name": "Щекастый свин", "kind": "folder", "folder": "chubbycheeks",
+ "pixel_only": true, "colorable": true, "no_snout": true, "body_ref": 111}
+```
+
+- `colorable: true` — body (and snout, if present) is tinted like the pix pig; face/accessories stay uncolored.
+- `no_snout: true` — no `snout.png`: the face files replace the snout entirely.
+- `body_ref` — the gray value of the dominant body color (0–255 or 0..1).
+
+Note: plugin 3.17.2 ignores these three keys — the skin still appears (a missing `snout.png`
+is simply skipped), but in plain grayscale. True tinting needs the matching plugin patch.
 
 ## Adding a new accessory
 
