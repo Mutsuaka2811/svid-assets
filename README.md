@@ -10,7 +10,7 @@ Only assets live here — no plugin source code.
 
 - `manifest.json` — catalog and file list (required)
 - `acc/*.png`, `accdark/*.png` — accessory sprites (dark variant for the «Опухоль» skin)
-- `pix/`, `std/`, `brown/`, `apple/`, `slime/`, `eater/`, `king/`, `suitcase/`, `melon/`, `chubbycheeks/`, `ochkisvid/`, `infect/` — skin frames
+- `pix/`, `std/`, `brown/`, `apple/`, `slime/`, `eater/`, `king/`, `suitcase/`, `melon/`, `chubbycheeks/`, `ochkisvid/`, `kaban/`, `infect/` — skin frames
 - `sounds/` — `.ogg` / `.mp3`
 
 ## Adding files without a plugin update
