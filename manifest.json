@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": "3.18.0-ukrainian",
+  "revision": "3.18.1-kaban-melon",
   "description": "Screen Pig Pet assets. Built-in files are mirrored here; new ones can be added without updating the plugin.",
   "skins": [
     {
@@ -33,7 +33,7 @@
       "folder": "kaban",
       "pixel_only": true,
       "no_adjust": false,
-      "snout_top": false,
+      "snout_top": true,
       "colorable": true,
       "body_ref": 111
     },
@@ -270,9 +270,9 @@
     "infect/std_face_half_eyes.png": 3374,
     "infect/std_face_open_eyes.png": 3704,
     "kaban/body.png": 767,
-    "kaban/face/closed.png": 684,
-    "kaban/face/half.png": 666,
-    "kaban/face/open.png": 656,
+    "kaban/face/closed.png": 815,
+    "kaban/face/half.png": 860,
+    "kaban/face/open.png": 845,
     "kaban/snout.png": 453,
     "king/body.png": 673,
     "king/crown.png": 577,
@@ -281,7 +281,7 @@
     "king/face/open.png": 628,
     "king/snout.png": 491,
     "melon/body.png": 941,
-    "melon/face/closed.png": 288,
+    "melon/face/closed.png": 546,
     "melon/face/half.png": 570,
     "melon/face/open.png": 652,
     "melon/melon_1.ogg": 5555,
