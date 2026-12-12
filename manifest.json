@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": "3.17.2-chubbycheeks",
+  "revision": "3.18.0-ukrainian",
   "description": "Screen Pig Pet assets. Built-in files are mirrored here; new ones can be added without updating the plugin.",
   "skins": [
     {
@@ -36,6 +36,18 @@
       "snout_top": false,
       "colorable": true,
       "body_ref": 111
+    },
+    {
+      "id": 11,
+      "name": "Украинский свин",
+      "kind": "folder",
+      "folder": "ukrainian",
+      "pixel_only": true,
+      "no_adjust": false,
+      "snout_top": false,
+      "colorable": false,
+      "secret": true,
+      "unlock_key": "unlock_ukrainian"
     }
   ],
   "accessories": [],
@@ -171,7 +183,12 @@
     "suitcase/face/closed.png",
     "suitcase/face/half.png",
     "suitcase/face/open.png",
-    "suitcase/snout.png"
+    "suitcase/snout.png",
+    "ukrainian/body.png",
+    "ukrainian/face/closed.png",
+    "ukrainian/face/half.png",
+    "ukrainian/face/open.png",
+    "ukrainian/snout.png"
   ],
   "sizes": {
     "acc/bowtie.png": 322,
@@ -220,7 +237,7 @@
     "brown/face.png": 1301,
     "brown/snout.png": 515,
     "chubbycheeks/body.png": 945,
-    "chubbycheeks/face/closed.png": 299,
+    "chubbycheeks/face/closed.png": 166,
     "chubbycheeks/face/half.png": 321,
     "chubbycheeks/face/open.png": 352,
     "chubbycheeks/snout.png": 319,
@@ -263,17 +280,17 @@
     "king/face/half.png": 573,
     "king/face/open.png": 628,
     "king/snout.png": 491,
-    "melon/body.png": 935,
-    "melon/face/closed.png": 605,
-    "melon/face/half.png": 660,
-    "melon/face/open.png": 726,
+    "melon/body.png": 941,
+    "melon/face/closed.png": 288,
+    "melon/face/half.png": 570,
+    "melon/face/open.png": 652,
     "melon/melon_1.ogg": 5555,
     "melon/melon_2.ogg": 7457,
     "melon/melon_3.ogg": 3929,
     "melon/melon_4.ogg": 8505,
-    "melon/snout.png": 518,
+    "melon/snout.png": 502,
     "ochkisvid/body.png": 625,
-    "ochkisvid/face/closed.png": 900,
+    "ochkisvid/face/closed.png": 470,
     "ochkisvid/face/half.png": 906,
     "ochkisvid/face/open.png": 921,
     "ochkisvid/snout.png": 392,
@@ -304,6 +321,11 @@
     "suitcase/face/closed.png": 533,
     "suitcase/face/half.png": 594,
     "suitcase/face/open.png": 621,
-    "suitcase/snout.png": 486
+    "suitcase/snout.png": 486,
+    "ukrainian/body.png": 771,
+    "ukrainian/face/closed.png": 597,
+    "ukrainian/face/half.png": 606,
+    "ukrainian/face/open.png": 644,
+    "ukrainian/snout.png": 518
   }
 }
